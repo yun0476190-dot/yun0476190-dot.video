@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FocusFlow AI｜課程影片 AI 問答平台</title>
+<meta name="description" content="問 AI 助教，就能跳回老師講解的那一秒。32 秒看完 FocusFlow AI。">
+<meta name="theme-color" content="#150b0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FocusFlow AI｜課程影片 AI 問答平台">
+<meta property="og:description" content="問 AI 助教，就能跳回老師講解的那一秒。32 秒看完 FocusFlow AI。">
+<meta property="og:url" content="https://yun0476190-dot.github.io/">
+<meta property="og:image" content="https://yun0476190-dot.github.io/poster.jpg">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='18' fill='%238a2230'/%3E%3Cpath d='M23 48V16h20v6.5H30.5v7H41V36H30.5v12z' fill='%23ffd2b3'/%3E%3C/svg%3E">
+<style>
+  :root {
+    --bg: #150b0e; --panel: #21141a; --line: #3d2730; --text: #fff6f0; --muted: #c9b3ad;
+    --orange: #ff7a2f; --wine: #7a1f2b; --wine-light: #a32a3a;
+  }
+  * { box-sizing: border-box; margin: 0; }
+  body {
+    min-height: 100vh; color: var(--text); background: radial-gradient(900px 520px at 78% -8%, #5a1826 0%, transparent 70%), var(--bg);
+    font: 17px/1.75 "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  }
+  .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+  header { display: flex; align-items: center; gap: 12px; padding: 24px 0; font-weight: 800; font-size: 20px; }
+  .tile { display: grid; place-items: center; width: 36px; height: 36px; border-radius: 10px; color: #ffd2b3; background: linear-gradient(135deg, var(--wine-light), var(--wine)); }
+  header em, h1 em { font-style: normal; color: var(--orange); }
+  h1 { margin: 20px 0 8px; font-size: clamp(30px, 5.2vw, 56px); font-weight: 900; line-height: 1.22; text-wrap: balance; }
+  h1 span { display: inline-block; }
+  .lead { max-width: 40em; margin-bottom: 28px; color: var(--muted); }
+  video { display: block; width: 100%; aspect-ratio: 16 / 9; border-radius: 14px; background: #000; box-shadow: 0 30px 80px rgba(0, 0, 0, .5); }
+  h2 { margin: 48px 0 4px; font-size: 24px; font-weight: 800; }
+  .hint { margin-bottom: 14px; color: var(--muted); font-size: 15px; }
+  ol { padding: 0; list-style: none; border-top: 1px solid var(--line); }
+  ol button {
+    display: grid; grid-template-columns: 74px 1fr; align-items: baseline; gap: 4px 12px; width: 100%; padding: 14px 12px; border: 0; border-bottom: 1px solid var(--line);
+    color: inherit; background: none; font: inherit; text-align: left; cursor: pointer;
+  }
+  ol button:hover { background: var(--panel); }
+  ol button[aria-current="true"] { background: var(--panel); box-shadow: inset 3px 0 var(--orange); }
+  time { color: var(--orange); font-weight: 800; font-variant-numeric: tabular-nums; }
+  ol strong { font-weight: 700; }
+  ol span { grid-column: 2; color: var(--muted); font-size: 15px; }
+  .links { display: flex; flex-wrap: wrap; gap: 12px; margin: 40px 0 0; }
+  .links a { padding: 11px 22px; border: 1px solid var(--line); border-radius: 10px; color: var(--text); font-weight: 700; text-decoration: none; }
+  .links a:first-child { border-color: var(--orange); color: #230d05; background: var(--orange); }
+  .links a:hover { filter: brightness(1.12); }
+  :focus-visible { outline: 3px solid var(--orange); outline-offset: 3px; }
+  footer { margin: 48px 0 40px; padding-top: 18px; border-top: 1px solid var(--line); color: var(--muted); font-size: 14px; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header><span class="tile" aria-hidden="true">F</span><span>FocusFlow <em>AI</em></span></header>
+  <main>
+    <h1><span>讓每一次提問，</span><span>都回到<em>知識的源頭</em></span></h1>
+    <p class="lead">FocusFlow AI 是課程影片的 AI 問答平台。看影片卡住了就問 AI 助教，點一下出處，直接跳回老師講解的那一秒。</p>
+
+    <video id="film" src="FocusFlow_AI_Demo.mp4" poster="poster.jpg" controls playsinline preload="metadata" aria-label="FocusFlow AI 產品展示影片，32 秒"></video>
+
+    <h2>影片裡有什麼</h2>
+    <p class="hint">點一下，影片就跳到那一秒。</p>
+    <ol id="chapters">
+      <li><button type="button" data-at="3.75"><time>0:04</time><strong>打錯字也聽得懂</strong><span>問「外來件」，AI 助教知道你要問的是「外來鍵」。</span></button></li>
+      <li><button type="button" data-at="7.5"><time>0:07</time><strong>跳回老師講解的那一秒</strong><span>每個答案都附上影片出處，點一下就到。</span></button></li>
+      <li><button type="button" data-at="10.35"><time>0:10</time><strong>測驗答錯，也能跳回講解</strong><span>看完解析，直接回到影片重新理解。</span></button></li>
+      <li><button type="button" data-at="13.15"><time>0:13</time><strong>AI 答不出來，就交給老師</strong><span>老師回答一次，之後其他同學問到同一題也能直接得到答案。</span></button></li>
+      <li><button type="button" data-at="17"><time>0:17</time><strong>在 LINE 也能問</strong><span>換個說法，一樣拿到老師認證的答案。</span></button></li>
+      <li><button type="button" data-at="19.75"><time>0:20</time><strong>全班常問的問題，變成短影片</strong><span>從課程影片找根據、排成腳本、做成影片，老師審核後發布。</span></button></li>
+    </ol>
+
+    <p class="links">
+      <a href="https://focusflow-ai-kt8o.onrender.com">開啟 FocusFlow AI</a>
+      <a href="https://github.com/yun0476190-dot/focusflow-ai">查看原始碼</a>
+    </p>
+  </main>
+  <footer>影片中的課程、學生與提問次數都是展示用的資料。LINE 畫面使用網站內建的 LINE 模擬器。</footer>
+</div>
+<script>
+  const film = document.getElementById('film');
+  const buttons = [...document.querySelectorAll('#chapters button')];
+  for (const button of buttons) {
+    button.addEventListener('click', () => {
+      film.currentTime = Number(button.dataset.at);
+      film.play().catch(() => {});
+      film.scrollIntoView({ behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth', block: 'center' });
+    });
+  }
+  const mark = () => {
+    const now = film.currentTime + 0.05;
+    const current = now < 28.1 ? buttons.filter((b) => Number(b.dataset.at) <= now).at(-1) : null;
+    for (const b of buttons) b.setAttribute('aria-current', String(b === current));
+  };
+  film.addEventListener('timeupdate', mark);
+  film.addEventListener('seeked', mark);
+</script>
+</body>
+</html>
